@@ -1,0 +1,7 @@
+Running: xsim.dir/pwm4_ip_tb_behav/xsimk.exe -simmode gui -wdb pwm4_ip_tb_behav.wdb -simrunnum 0 -socket 59800
+Design successfully loaded
+Design Loading Memory Usage: 11608 KB (Peak: 11608 KB)
+Design Loading CPU Usage: 31 ms
+Simulation completed
+Simulation Memory Usage: 18716 KB (Peak: 18716 KB)
+Simulation CPU Usage: 311 ms

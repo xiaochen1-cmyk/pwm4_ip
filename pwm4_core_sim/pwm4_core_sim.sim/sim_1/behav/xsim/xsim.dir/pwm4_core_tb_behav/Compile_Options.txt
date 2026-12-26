@@ -1,0 +1,1 @@
+-wto "876d7a45d29a48bbab4ffb33b61f30b1" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "pwm4_core_tb_behav" "xil_defaultlib.pwm4_core_tb" -log "elaborate.log" 

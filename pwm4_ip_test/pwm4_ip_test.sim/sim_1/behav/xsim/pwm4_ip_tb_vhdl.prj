@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../pwm4_ip_test.ip_user_files/bd/design_1/ipshared/c9b0/hdl/pwm4_core.vhd" \
+"../../../../pwm4_ip_test.ip_user_files/bd/design_1/ipshared/c9b0/hdl/pwm4_ip_v1_0_S00_AXI.vhd" \
+"../../../../pwm4_ip_test.ip_user_files/bd/design_1/ipshared/c9b0/hdl/pwm4_ip_v1_0.vhd" \
+"../../../../pwm4_ip_test.ip_user_files/bd/design_1/ip/design_1_pwm4_ip_0_0/sim/design_1_pwm4_ip_0_0.vhd" \
+
+# Do not sort compile order
+nosort

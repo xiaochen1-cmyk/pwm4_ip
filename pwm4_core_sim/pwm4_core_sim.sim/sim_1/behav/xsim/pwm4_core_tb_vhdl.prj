@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../pwm4_core_sim.srcs/sources_1/new/pwm4.vhd" \
+"../../../../pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd" \
+
+# Do not sort compile order
+nosort

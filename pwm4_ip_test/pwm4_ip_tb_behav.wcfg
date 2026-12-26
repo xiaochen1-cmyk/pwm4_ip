@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="pwm4_ip_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="axi_vip_pkg" />
+            <top_module name="glbl" />
+            <top_module name="pwm4_ip_tb" />
+            <top_module name="std" />
+            <top_module name="xil_common_vip_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="999995fs"></ZoomStartTime>
+      <ZoomEndTime time="1000000fs"></ZoomEndTime>
+      <Cursor1Time time="999997fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="223"></NameColumnWidth>
+      <ValueColumnWidth column_width="109"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="75" />
+   <wvobject fp_name="/pwm4_ip_tb/aclk" type="logic">
+      <obj_property name="ElementShortName">aclk</obj_property>
+      <obj_property name="ObjectShortName">aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/aresetn" type="logic">
+      <obj_property name="ElementShortName">aresetn</obj_property>
+      <obj_property name="ObjectShortName">aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/pwm" type="array">
+      <obj_property name="ElementShortName">pwm[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pwm[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/prot" type="array">
+      <obj_property name="ElementShortName">prot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">prot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/resp" type="array">
+      <obj_property name="ElementShortName">resp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">resp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/rd" type="array">
+      <obj_property name="ElementShortName">rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/hi" type="array">
+      <obj_property name="ElementShortName">hi[0:3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">hi[0:3][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/BASE" type="array">
+      <obj_property name="ElementShortName">BASE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BASE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/CTRL" type="array">
+      <obj_property name="ElementShortName">CTRL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/PRESCALE" type="array">
+      <obj_property name="ElementShortName">PRESCALE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PRESCALE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUTY0" type="array">
+      <obj_property name="ElementShortName">DUTY0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DUTY0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUTY1" type="array">
+      <obj_property name="ElementShortName">DUTY1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DUTY1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUTY2" type="array">
+      <obj_property name="ElementShortName">DUTY2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DUTY2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUTY3" type="array">
+      <obj_property name="ElementShortName">DUTY3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DUTY3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/STATUS" type="array">
+      <obj_property name="ElementShortName">STATUS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STATUS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/ID" type="array">
+      <obj_property name="ElementShortName">ID[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ID[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/pwm_out" type="array">
+      <obj_property name="ElementShortName">pwm_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pwm_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_ACLK" type="logic">
+      <obj_property name="ElementShortName">S_AXI_ACLK</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ACLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_ARESETN" type="logic">
+      <obj_property name="ElementShortName">S_AXI_ARESETN</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARESETN</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_AWADDR" type="array">
+      <obj_property name="ElementShortName">S_AXI_AWADDR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_AWADDR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_AWPROT" type="array">
+      <obj_property name="ElementShortName">S_AXI_AWPROT[2:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_AWPROT[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_AWVALID" type="logic">
+      <obj_property name="ElementShortName">S_AXI_AWVALID</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_AWVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_AWREADY" type="logic">
+      <obj_property name="ElementShortName">S_AXI_AWREADY</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_AWREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_WDATA" type="array">
+      <obj_property name="ElementShortName">S_AXI_WDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_WDATA[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_WSTRB" type="array">
+      <obj_property name="ElementShortName">S_AXI_WSTRB[3:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_WSTRB[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_WVALID" type="logic">
+      <obj_property name="ElementShortName">S_AXI_WVALID</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_WVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_WREADY" type="logic">
+      <obj_property name="ElementShortName">S_AXI_WREADY</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_WREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_BRESP" type="array">
+      <obj_property name="ElementShortName">S_AXI_BRESP[1:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_BRESP[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_BVALID" type="logic">
+      <obj_property name="ElementShortName">S_AXI_BVALID</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_BVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_BREADY" type="logic">
+      <obj_property name="ElementShortName">S_AXI_BREADY</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_BREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_ARADDR" type="array">
+      <obj_property name="ElementShortName">S_AXI_ARADDR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARADDR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_ARPROT" type="array">
+      <obj_property name="ElementShortName">S_AXI_ARPROT[2:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARPROT[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_ARVALID" type="logic">
+      <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_ARREADY" type="logic">
+      <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_RDATA" type="array">
+      <obj_property name="ElementShortName">S_AXI_RDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_RDATA[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_RRESP" type="array">
+      <obj_property name="ElementShortName">S_AXI_RRESP[1:0]</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_RRESP[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_RVALID" type="logic">
+      <obj_property name="ElementShortName">S_AXI_RVALID</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_RVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/S_AXI_RREADY" type="logic">
+      <obj_property name="ElementShortName">S_AXI_RREADY</obj_property>
+      <obj_property name="ObjectShortName">S_AXI_RREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_awaddr" type="array">
+      <obj_property name="ElementShortName">axi_awaddr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_awaddr[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_awready" type="logic">
+      <obj_property name="ElementShortName">axi_awready</obj_property>
+      <obj_property name="ObjectShortName">axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_wready" type="logic">
+      <obj_property name="ElementShortName">axi_wready</obj_property>
+      <obj_property name="ObjectShortName">axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_bresp" type="array">
+      <obj_property name="ElementShortName">axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_araddr" type="array">
+      <obj_property name="ElementShortName">axi_araddr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_araddr[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_arready" type="logic">
+      <obj_property name="ElementShortName">axi_arready</obj_property>
+      <obj_property name="ObjectShortName">axi_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_rdata" type="array">
+      <obj_property name="ElementShortName">axi_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_rresp" type="array">
+      <obj_property name="ElementShortName">axi_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/axi_rvalid" type="logic">
+      <obj_property name="ElementShortName">axi_rvalid</obj_property>
+      <obj_property name="ObjectShortName">axi_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg0" type="array">
+      <obj_property name="ElementShortName">slv_reg0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg1" type="array">
+      <obj_property name="ElementShortName">slv_reg1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg2" type="array">
+      <obj_property name="ElementShortName">slv_reg2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg3" type="array">
+      <obj_property name="ElementShortName">slv_reg3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg4" type="array">
+      <obj_property name="ElementShortName">slv_reg4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg5" type="array">
+      <obj_property name="ElementShortName">slv_reg5[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg5[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg6" type="array">
+      <obj_property name="ElementShortName">slv_reg6[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg6[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg7" type="array">
+      <obj_property name="ElementShortName">slv_reg7[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg7[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg_rden" type="logic">
+      <obj_property name="ElementShortName">slv_reg_rden</obj_property>
+      <obj_property name="ObjectShortName">slv_reg_rden</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg_wren" type="logic">
+      <obj_property name="ElementShortName">slv_reg_wren</obj_property>
+      <obj_property name="ObjectShortName">slv_reg_wren</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/reg_data_out" type="array">
+      <obj_property name="ElementShortName">reg_data_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg_data_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/byte_index" type="other">
+      <obj_property name="ElementShortName">byte_index</obj_property>
+      <obj_property name="ObjectShortName">byte_index</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/aw_en" type="logic">
+      <obj_property name="ElementShortName">aw_en</obj_property>
+      <obj_property name="ObjectShortName">aw_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/pwm_i" type="array">
+      <obj_property name="ElementShortName">pwm_i[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pwm_i[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/cnt_i" type="array">
+      <obj_property name="ElementShortName">cnt_i[7:0]</obj_property>
+      <obj_property name="ObjectShortName">cnt_i[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/C_S_AXI_DATA_WIDTH" type="other">
+      <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH</obj_property>
+      <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/C_S_AXI_ADDR_WIDTH" type="other">
+      <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH</obj_property>
+      <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/ADDR_LSB" type="other">
+      <obj_property name="ElementShortName">ADDR_LSB</obj_property>
+      <obj_property name="ObjectShortName">ADDR_LSB</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/OPT_MEM_ADDR_BITS" type="other">
+      <obj_property name="ElementShortName">OPT_MEM_ADDR_BITS</obj_property>
+      <obj_property name="ObjectShortName">OPT_MEM_ADDR_BITS</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/IP_ID" type="array">
+      <obj_property name="ElementShortName">IP_ID[31:0]</obj_property>
+      <obj_property name="ObjectShortName">IP_ID[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg0" type="array">
+      <obj_property name="ElementShortName">slv_reg0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg1" type="array">
+      <obj_property name="ElementShortName">slv_reg1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg2" type="array">
+      <obj_property name="ElementShortName">slv_reg2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg3" type="array">
+      <obj_property name="ElementShortName">slv_reg3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg4" type="array">
+      <obj_property name="ElementShortName">slv_reg4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm4_ip_tb/DUT/design_1_i/pwm4_ip_0/U0/pwm4_ip_v1_0_S00_AXI_inst/slv_reg5" type="array">
+      <obj_property name="ElementShortName">slv_reg5[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg5[31:0]</obj_property>
+   </wvobject>
+</wave_config>

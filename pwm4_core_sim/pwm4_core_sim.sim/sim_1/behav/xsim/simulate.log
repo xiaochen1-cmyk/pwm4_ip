@@ -1,0 +1,28 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+Note: TH1 kenh 0: muc 1 = 32 / 255 clock -> OK
+Time: 7725 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH1 kenh 1: muc 1 = 96 / 255 clock -> OK
+Time: 7725 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH1 kenh 2: muc 1 = 160 / 255 clock -> OK
+Time: 7725 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH1 kenh 3: muc 1 = 224 / 255 clock -> OK
+Time: 7725 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH2 kenh 0: muc 1 = 255 / 255 clock -> OK
+Time: 17925 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH2 kenh 1: muc 1 = 0 / 255 clock -> OK
+Time: 17925 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH2 kenh 2: muc 1 = 0 / 255 clock -> OK
+Time: 17925 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH2 kenh 3: muc 1 = 128 / 255 clock -> OK
+Time: 17925 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH3 kenh 0: muc 1 = 128 / 1020 clock -> OK
+Time: 58635 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH3 kenh 1: muc 1 = 384 / 1020 clock -> OK
+Time: 58635 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH3 kenh 2: muc 1 = 640 / 1020 clock -> OK
+Time: 58635 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: TH3 kenh 3: muc 1 = 896 / 1020 clock -> OK
+Time: 58635 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd
+Note: ===== pwm4_core: TAT CA DUNG =====
+Time: 58635 ns  Iteration: 1  Process: /pwm4_core_tb/stim  File: D:/pwm4/pwm4_core_sim/pwm4_core_sim.srcs/sim_1/new/pwm4_tb.vhd

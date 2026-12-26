@@ -1,0 +1,25 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+XilinxAXIVIP: Found at Path: pwm4_ip_tb.DUT.design_1_i.axi_vip_0.inst
+ERROR: 55 ns pwm4_ip_tb.DUT.design_1_i.axi_vip_0.inst.IF  : XILINX_RESET_PULSE_WIDTH: Holding AXI ARESETN asserted for 16 cycles of the slowest AXI clock is generally a sufficient reset pulse width for Xilinx IP. --UG1037. To downgrade, use <hierarchy_path to VIP>.IF.set_xilinx_reset_check_to_warn(), or filter using clr_xilinx_reset_check().
+1. Doc thanh ghi ID:
+        ID = 50574d34 -> OK
+2. Ghi cau hinh va doc lai:
+      CTRL = 0000000f -> OK
+     DUTY0 = 00000000 -> OK
+     DUTY1 = 00000040 -> OK
+     DUTY2 = 00000080 -> OK
+     DUTY3 = 000000ff -> OK
+3. Do duty 4 kenh (0 / 64 / 128 / 255):
+  kenh 0: muc 1 = 0 / 255 clock (0%) -> OK
+  kenh 1: muc 1 = 64 / 255 clock (25%) -> OK
+  kenh 2: muc 1 = 128 / 255 clock (50%) -> OK
+  kenh 3: muc 1 = 255 / 255 clock (100%) -> OK
+4. Doi duty, tat kenh 1 (CTRL = 1101):
+  kenh 0: muc 1 = 255 / 255 clock (100%) -> OK
+  kenh 1: muc 1 = 0 / 255 clock (0%) -> OK
+  kenh 2: muc 1 = 10 / 255 clock (3%) -> OK
+  kenh 3: muc 1 = 191 / 255 clock (74%) -> OK
+===== pwm4_ip: TEST SUCCEEDED =====
+Executing Axi4 End Of Simulation checks
+$finish called at time : 18385 ns : File "/wrk/2019.2/continuous/2019_11_06_2708876/packages/customer/vivado/data/xilinx_vip/hdl/axi_vip_axi4pc.sv" Line 3126
