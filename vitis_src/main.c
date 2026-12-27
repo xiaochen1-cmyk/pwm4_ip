@@ -1,19 +1,3 @@
-/******************************************************************************
- * De tai: pwm4_ip - 4 kenh PWM 8 bit doc lap dieu khien 4 LED
- * Phan mem chay tren MicroBlaze (Vitis)
- *
- * Bang thanh ghi cua IP:
- *   0x00 CTRL      bit[3:0] = bat/tat kenh 0..3
- *   0x04 PRESCALE  f_pwm = f_clk / ((PRESCALE + 1) * 255)
- *   0x08..0x14     DUTY0..DUTY3 (0..255): 0 = tat, 255 = sang hoan toan
- *   0x18 STATUS    bit[3:0] = trang thai 4 ngo ra PWM
- *   0x1C ID        = 0x50574D34 ("PWM4")
- *
- * Cach dieu khien tren board Arty A7:
- *   SW0 = 0 : che do TAY  - nhan BTNi de tang do sang LED i (6 muc, quay vong)
- *   SW0 = 1 : che do TU DONG - 4 LED "tho" lech pha nhau (hieu ung song)
- *   SW1 = 1 : tat ca 4 kenh (ghi CTRL = 0) - kiem tra chuc nang enable
- ******************************************************************************/
 #include "platform.h"
 #include "xil_printf.h"
 #include "xparameters.h"
@@ -21,20 +5,18 @@
 #include "xgpio.h"
 #include "sleep.h"
 
-/* ----- Kiem tra lai cac ten nay trong xparameters.h ----- */
 #define PWM4_BASE   XPAR_PWM4_IP_0_S00_AXI_BASEADDR
 #define GPIO_ID     XPAR_AXI_GPIO_0_DEVICE_ID
-#define CLK_HZ      XPAR_CPU_CORE_CLOCK_FREQ_HZ      /* 100 MHz */
+#define CLK_HZ      XPAR_CPU_CORE_CLOCK_FREQ_HZ     
 
-/* ----- Offset thanh ghi ----- */
 #define REG_CTRL     0x00
 #define REG_PRESCALE 0x04
 #define REG_DUTY0    0x08
 #define REG_STATUS   0x18
 #define REG_ID       0x1C
 
-#define BTN_CH  1          /* GPIO kenh 1: 4 nut nhan  */
-#define SW_CH   2          /* GPIO kenh 2: 4 cong tac  */
+#define BTN_CH  1         
+#define SW_CH   2          
 
 XGpio gpio;
 
